@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Алеся Вакулик — CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-light: #eff6ff;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 1.5rem;
+      box-shadow: 0 4px 24px rgba(0,0,0,.06);
+      overflow: hidden;
+    }
+    .header {
+      background: linear-gradient(135deg, var(--primary), #1d4ed8);
+      color: #fff;
+      padding: 2.5rem 3rem;
+    }
+    .header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: .25rem;
+    }
+    .header .title {
+      font-size: 1.1rem;
+      opacity: .9;
+      margin-bottom: 1rem;
+    }
+    .header .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem 1.5rem;
+      font-size: .9rem;
+      opacity: .9;
+    }
+    .header .contact a {
+      color: #fff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255,255,255,.3);
+    }
+    .header .contact a:hover { border-color: #fff; }
+    .body { padding: 2.5rem 3rem; }
+    .section {
+      margin-bottom: 2rem;
+    }
+    .section:last-child { margin-bottom: 0; }
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      margin-bottom: 1rem;
+      padding-bottom: .5rem;
+      border-bottom: 2px solid var(--border);
+    }
+    .section-title i { margin-right: .5rem; }
+    .job {
+      margin-bottom: 1.5rem;
+    }
+    .job:last-child { margin-bottom: 0; }
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: .25rem .75rem;
+      margin-bottom: .25rem;
+    }
+    .job-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+    }
+    .job-company {
+      font-weight: 600;
+      color: var(--primary);
+    }
+    .job-date {
+      font-size: .85rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .job-details {
+      font-size: .9rem;
+      color: var(--text-muted);
+      margin-bottom: .5rem;
+    }
+    .duties {
+      list-style: none;
+      padding: 0;
+    }
+    .duties li {
+      position: relative;
+      padding-left: 1.25rem;
+      margin-bottom: .3rem;
+      font-size: .9rem;
+    }
+    .duties li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+    }
+    .education-block {
+      margin-bottom: 1rem;
+    }
+    .education-block:last-child { margin-bottom: 0; }
+    .edu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: .25rem .75rem;
+    }
+    .edu-institution {
+      font-weight: 600;
+    }
+    .edu-date {
+      font-size: .85rem;
+      color: var(--text-muted);
+    }
+    .edu-desc {
+      font-size: .9rem;
+      color: var(--text-muted);
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .5rem 2rem;
+    }
+    .skill-item {
+      font-size: .9rem;
+      padding-left: 1rem;
+      position: relative;
+    }
+    .skill-item::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: 700;
+    }
+    .about-text {
+      font-size: .9rem;
+      color: var(--text-muted);
+      margin-bottom: .75rem;
+      line-height: 1.7;
+    }
+    .about-text:last-child { margin-bottom: 0; }
+    .label {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: .8rem;
+      font-weight: 600;
+      padding: .15rem .7rem;
+      border-radius: 999px;
+      margin: .2rem .3rem .2rem 0;
+    }
+    @media (max-width: 640px) {
+      .header, .body { padding: 1.5rem; }
+      .header h1 { font-size: 1.5rem; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .job-header { flex-direction: column; align-items: flex-start; }
+      .edu-header { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Алеся Вакулик</h1>
+      <div class="title">Специалист технической поддержки</div>
+      <div class="contact">
+        <span>+375 (29) 336 21 12</span>
+        <a href="mailto:vakulic.a2001@gmail.com">vakulic.a2001@gmail.com</a>
+        <span>Минск, Беларусь</span>
+        <span>Английский — продвинутый</span>
+      </div>
+    </div>
+    <div class="body">
+      <div class="section">
+        <div class="section-title">Опыт работы</div>
+
+        <div class="job">
+          <div class="job-header">
+            <span><span class="job-title">Специалист технической поддержки</span> — <span class="job-company">ООО «Саппорт Деск Технолоджис»</span></span>
+            <span class="job-date">мар 2025 — май 2026</span>
+          </div>
+          <ul class="duties">
+            <li>Выстраивание и поддержание взаимоотношений с зарубежными пользователями</li>
+            <li>Помощь пользователям через чаты и звонки</li>
+            <li>Консультация пользователей через MBSS на английском и других языках</li>
+            <li>Эскалация поступающих запросов</li>
+            <li>Работа с удержанием игроков и персональными предложениями</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <span><span class="job-title">Junior Booker</span> — <span class="job-company">ООО «Нагорный модел менеджмент»</span></span>
+            <span class="job-date">дек 2024 — янв 2025</span>
+          </div>
+          <ul class="duties">
+            <li>Ведение базы потенциальных моделей, связь с действующими моделями и их родителями</li>
+            <li>Взаимодействие с белорусскими и российскими брендами, письменная коммуникация</li>
+            <li>Организация и согласование съемок, подбор моделей</li>
+            <li>Ведение Instagram-страницы: посты, сториз, переписка</li>
+            <li>Сбор фото- и видеоматериалов, работа с платформой MEDIASLIDE</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <span><span class="job-title">Специалист Управления ипотечного кредитования</span> — <span class="job-company">ЗАО «МТБанк»</span></span>
+            <span class="job-date">сен 2024 — ноя 2024</span>
+          </div>
+          <ul class="duties">
+            <li>Консультирование клиентов по ипотечному кредитованию</li>
+            <li>Прием документов для рассмотрения вопроса о выдаче кредитов</li>
+            <li>Оформление и подписание пакета документов с клиентами</li>
+            <li>Оформление кредитных договоров, допсоглашений, формирование кредитного досье</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <span><span class="job-title">Агент группы входящих продаж</span> — <span class="job-company">ЗАО «МТБанк»</span></span>
+            <span class="job-date">мар 2022 — сен 2024</span>
+          </div>
+          <ul class="duties">
+            <li>Обработка поступающих звонков и обращений (лиды, чаты)</li>
+            <li>Регистрация обращений в CRM-системе</li>
+            <li>Консультирование клиентов, разрешение спорных ситуаций</li>
+            <li>Оформление заявок на продукты организации, кросс-продажи</li>
+            <li>Взаимодействие с сотрудниками других управлений</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Образование</div>
+        <div class="education-block">
+          <div class="edu-header">
+            <span class="edu-institution">Минский государственный лингвистический университет</span>
+            <span class="edu-date">2019 — 2024</span>
+          </div>
+          <div class="edu-desc">Переводческий факультет, «Современные иностранные языки (перевод)», диплом бакалавра</div>
+        </div>
+        <div class="education-block">
+          <div class="edu-header">
+            <span class="edu-institution">Тренинг по наставничеству — ЗАО «МТБанк»</span>
+            <span class="edu-date">июн 2023</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Профессиональные навыки</div>
+        <div class="skills-grid">
+          <div class="skill-item">Работа в продажах, знание этапов продаж</div>
+          <div class="skill-item">Умение слушать и понимать клиента</div>
+          <div class="skill-item">Многозадачность, оперативный поиск информации</div>
+          <div class="skill-item">Наставничество, адаптация новых сотрудников</div>
+          <div class="skill-item">Ведение деловой переписки</div>
+          <div class="skill-item">Ведение документооборота</div>
+          <div class="skill-item">Уверенный пользователь ПК (Word, PowerPoint, CRM)</div>
+          <div class="skill-item">Английский — продвинутый (разговорный, письменный)</div>
+          <div class="skill-item">Немецкий — базовый (разговорный, письменный)</div>
+          <div class="skill-item">Письменный и устный перевод (английский ↔ русский)</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">О себе</div>
+        <p class="about-text">
+          Контактность: хорошо работаю в команде, умею идти на компромисс, адекватно реагирую на критику, стремлюсь обучаться и совершенствовать навыки. Ответственность: стараюсь выполнять работу добросовестно и в срок.
+        </p>
+        <p class="about-text">
+          Люблю английский язык. Есть большое желание с ним работать. Увлекаюсь фотографией, обработкой фото и монтажом видео. Был опыт подработки SMM-специалистом (ведение Instagram кафе, разработка стратегий продвижения). Подрабатывала ассистентом в украинском модельном агентстве «Mazer». Веду активный образ жизни (фитнес, плавание).
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
