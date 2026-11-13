@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Алеся Вакулик — CV / Resume</title>
+  <title>Алеся Вакулик — поддержка и координация</title>
+  <meta name="description" content="Алеся Вакулик, Минск. Поддержка и координация, английский C1. Чаты и звонки, CRM, бронирование, контроль качества.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
@@ -103,10 +104,7 @@
       background: rgba(255,255,255,.12);
       border-color: rgba(255,255,255,.7);
     }
-    .download-btn svg {
-      width: 14px;
-      height: 14px;
-    }
+    .download-btn svg { width: 14px; height: 14px; }
     .body { padding: 2.5rem; }
     .section { margin-bottom: 2.25rem; }
     .section:last-child { margin-bottom: 0; }
@@ -120,7 +118,19 @@
       padding-bottom: .5rem;
       border-bottom: 2px solid var(--border);
     }
-
+    .profile {
+      font-size: .95rem;
+      line-height: 1.65;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+    .chip {
+      background: var(--accent-light);
+      color: #0369a1;
+      font-size: .8rem;
+      font-weight: 600;
+      padding: .2rem .75rem;
+      border-radius: 999px;
+    }
     .education-block { margin-bottom: 1rem; }
     .education-block:last-child { margin-bottom: 0; }
     .edu-header {
@@ -142,34 +152,6 @@
       color: var(--text-muted);
       margin-top: .15rem;
     }
-
-    .skills-group { margin-bottom: 1.25rem; }
-    .skills-group:last-child { margin-bottom: 0; }
-    .skills-group-title {
-      font-size: .85rem;
-      font-weight: 600;
-      color: var(--primary);
-      margin-bottom: .5rem;
-      text-transform: uppercase;
-      letter-spacing: .04em;
-    }
-    .skills-list {
-      list-style: none;
-      padding: 0;
-    }
-    .skills-list li {
-      position: relative;
-      padding-left: 1.2rem;
-      margin-bottom: .35rem;
-      font-size: .9rem;
-    }
-    .skills-list li::before {
-      content: "—";
-      position: absolute;
-      left: 0;
-      color: var(--accent);
-    }
-
     .job {
       margin-bottom: 1.75rem;
       padding-left: 1.25rem;
@@ -184,11 +166,7 @@
       gap: .25rem .75rem;
       margin-bottom: .25rem;
     }
-    .job-title {
-      font-weight: 700;
-      font-size: 1rem;
-      color: var(--text);
-    }
+    .job-title { font-weight: 700; font-size: 1rem; color: var(--text); }
     .job-company { font-weight: 600; color: var(--accent); }
     .job-date {
       font-size: .85rem;
@@ -201,10 +179,7 @@
       color: var(--text-muted);
       margin-bottom: .5rem;
     }
-    .duties {
-      list-style: none;
-      padding: 0;
-    }
+    .duties { list-style: none; padding: 0; }
     .duties li {
       position: relative;
       padding-left: 1.2rem;
@@ -218,71 +193,35 @@
       left: 0;
       color: var(--accent);
     }
-
-    .lang-badge {
-      display: inline-block;
-      background: var(--accent-light);
-      color: var(--accent);
-      font-size: .8rem;
-      font-weight: 600;
-      padding: .15rem .7rem;
-      border-radius: 999px;
-      margin: .15rem .2rem .15rem 0;
-    }
-
-    .extra-job {
-      margin-bottom: 1rem;
-    }
+    .extra-job { margin-bottom: 1rem; }
     .extra-job:last-child { margin-bottom: 0; }
-    .extra-job-title {
-      font-weight: 600;
-      font-size: .9rem;
-      margin-bottom: .15rem;
-    }
-    .extra-job-desc {
-      font-size: .9rem;
-      color: var(--text-muted);
-      padding-left: 1.2rem;
-    }
-
+    .extra-job-title { font-weight: 600; font-size: .9rem; margin-bottom: .15rem; }
+    .extra-job-desc { font-size: .9rem; color: var(--text-muted); }
     @media (max-width: 640px) {
       .header { flex-direction: column; text-align: center; padding: 1.5rem; gap: 1rem; }
       .body { padding: 1.5rem; }
-      .downloads { justify-content: center; }
+      .downloads, .chips { justify-content: center; }
       .contact-item { font-size: .8rem; }
-      .job-header { flex-direction: column; align-items: flex-start; }
-      .edu-header { flex-direction: column; align-items: flex-start; }
+      .job-header, .edu-header { flex-direction: column; align-items: flex-start; }
     }
-
     @media print {
-      body {
-        background: #fff;
-        padding: 0;
-        color: #000;
-        font-size: 11pt;
-        line-height: 1.4;
-      }
-      .container {
-        max-width: 100%;
-        box-shadow: none;
-        border-radius: 0;
-      }
+      body { background: #fff; padding: 0; color: #000; font-size: 11pt; line-height: 1.4; }
+      .container { max-width: 100%; box-shadow: none; border-radius: 0; }
       .header {
         background: #1e293b !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
         padding: 1.5rem 2rem;
       }
-      .header-info { color: #fff; }
-      .header .title { color: rgba(255,255,255,.85); }
-      .contact-item { color: rgba(255,255,255,.85); }
-      .contact-item svg { color: rgba(255,255,255,.7); }
       .downloads { display: none; }
-      .section { margin-bottom: 1rem; }
-      .section-title { margin-bottom: .5rem; }
-      .job { margin-bottom: 1rem; break-inside: avoid; }
+      .header { gap: 1rem; padding: 1rem 1.4rem; }
+      .header-photo img { width: 72px; height: 72px; }
+      .body { padding: 1rem 1.3rem; }
+      .section { margin-bottom: .85rem; }
+      .section-title { margin-bottom: .45rem; }
+      .job { margin-bottom: .7rem; break-inside: avoid; }
       .duties li { margin-bottom: .15rem; }
-      .lang-badge {
+      .chip {
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
@@ -291,197 +230,172 @@
 </head>
 <body>
   <div class="container">
-    <div class="header">
+    <header class="header">
       <div class="header-photo">
         <img src="Рисунок1.jpg" alt="Алеся Вакулик">
       </div>
       <div class="header-info">
         <h1>Алеся Вакулик</h1>
-        <div class="title">Специалист технической поддержки</div>
+        <p class="title">Поддержка и координация, английский C1</p>
         <div class="contact">
           <span class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            +375 (29) 336 21 12
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+375293362112">+375 (29) 336 21 12</a>
           </span>
           <span class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             <a href="mailto:vakulic.a2001@gmail.com">vakulic.a2001@gmail.com</a>
           </span>
           <span class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Минск, Беларусь
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Минск
           </span>
           <span class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-            Английский — продвинутый
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Telegram: тот же номер
           </span>
         </div>
         <div class="downloads">
-          <a class="download-btn" href="Вакулик_Алеся_Юрьевна_Резюме.pdf" target="_blank" download>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <a class="download-btn" href="Вакулик_Алеся_Юрьевна_Резюме.pdf" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             PDF
           </a>
-          <a class="download-btn" href="Вакулик_Алеся_Юрьевна_Резюме.docx" target="_blank" download>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <a class="download-btn" href="Вакулик_Алеся_Юрьевна_Резюме.docx" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
             DOCX
           </a>
         </div>
       </div>
-    </div>
-    <div class="body">
+    </header>
 
-      <div class="section">
-        <div class="section-title">Образование</div>
+    <main class="body">
+      <section class="section">
+        <h2 class="section-title">Профиль</h2>
+        <p class="profile">Специалист поддержки и координации с английским C1. Есть опыт чатов и звонков, банковских обращений и операционного бронирования. Веду деловую переписку, работаю в CRM и закрываю нестандартные ситуации по регламенту. Ищу роль в продуктовой компании, где английский нужен в ежедневной работе. Формат: офис или гибрид в Минске.</p>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Навыки</h2>
+        <div class="chips">
+          <span class="chip">Английский C1</span>
+          <span class="chip">Немецкий A2/B1</span>
+          <span class="chip">Чаты и звонки</span>
+          <span class="chip">KYC и платежи</span>
+          <span class="chip">Контроль качества</span>
+          <span class="chip">Бронирование</span>
+          <span class="chip">SAP CRM</span>
+          <span class="chip">Самотур</span>
+          <span class="chip">Mediaslide</span>
+          <span class="chip">Outlook</span>
+          <span class="chip">MS Word, PowerPoint</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Опыт работы</h2>
+
+        <article class="job">
+          <div class="job-header">
+            <span><span class="job-title">Специалист по туризму</span>, <span class="job-company">ООО «ТТ-БЕЛ»</span></span>
+            <span class="job-date">03.08.2026-11.11.2026</span>
+          </div>
+          <p class="job-details">Минск</p>
+          <ul class="duties">
+            <li>Вела бронирования в «Самотур» и консультировала турагентства по телефону.</li>
+            <li>Переписывалась на английском в Outlook с отелями и принимающими компаниями: даты, состав, категория, подтверждение и аннуляция.</li>
+            <li>Пересчитывала стоимость после изменений. Была в командировке в Москве.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-header">
+            <span><span class="job-title">Специалист технической поддержки</span>, <span class="job-company">ООО «Саппорт Деск Технолоджис»</span></span>
+            <span class="job-date">2025-2026</span>
+          </div>
+          <p class="job-details">Минск</p>
+          <ul class="duties">
+            <li>Обрабатывала чаты и звонки на английском и русском: аккаунт, платежи, бонусы, KYC, игровой процесс и технические сбои.</li>
+            <li>Разбирала спорные ситуации и оформляла компенсацию, если ошибка была на стороне системы. Эскалировала запросы в финансы, технический отдел и комплаенс.</li>
+            <li>Ежемесячная оценка качества консультаций от 96 из 100.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-header">
+            <span><span class="job-title">Junior Booker</span>, <span class="job-company">ООО «Нагорный модел менеджмент»</span></span>
+            <span class="job-date">2024-2025</span>
+          </div>
+          <p class="job-details">Минск</p>
+          <ul class="duties">
+            <li>Вела базу моделей и подбирала кандидатов под требования проекта.</li>
+            <li>Переписывалась с агентствами и брендами на русском и английском, вела профили и подборки в Mediaslide.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-header">
+            <span><span class="job-title">Специалист Управления ипотечного кредитования</span>, <span class="job-company">ЗАО «МТБанк»</span></span>
+            <span class="job-date">06.09.2024-29.11.2024</span>
+          </div>
+          <p class="job-details">ДО «Северный Берег», Минск</p>
+          <ul class="duties">
+            <li>Консультировала по ипотечным программам, принимала пакет документов и делала первичную оценку платёжеспособности.</li>
+            <li>Готовила кредитные договоры, дополнительные соглашения, залог и поручительство, вела кредитные досье.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-header">
+            <span><span class="job-title">Агент группы входящих продаж</span>, <span class="job-company">ЗАО «МТБанк»</span></span>
+            <span class="job-date">2022-2024</span>
+          </div>
+          <p class="job-details">Управление клиентского сервиса, Минск</p>
+          <ul class="duties">
+            <li>Принимала входящие звонки, анкеты и письменные обращения, регистрировала их в SAP CRM.</li>
+            <li>Оформляла заявки на карты, кредиты и страховки, разбирала спорные ситуации вместе с внутренними подразделениями.</li>
+            <li>Проводила обучение стажёров: планы, ролевые игры, калибровка звонков и обратная связь. Тренинг по наставничеству, 2023.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Дополнительно</h2>
+        <div class="extra-job">
+          <p class="extra-job-title">SMM, подработка</p>
+          <p class="extra-job-desc">Стратегия, съёмка, обработка фото, монтаж и ведение аккаунтов. Даты не указаны.</p>
+        </div>
+        <div class="extra-job">
+          <p class="extra-job-title">Ассистент, модельное агентство «Mazer»</p>
+          <p class="extra-job-desc">Английская переписка с партнёрами, визовая поддержка, сайт, организация съёмок. Даты не указаны.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Образование</h2>
         <div class="education-block">
           <div class="edu-header">
-            <span class="edu-institution">Минский государственный лингвистический университет</span>
-            <span class="edu-year">2019 – 2024</span>
+            <p class="edu-institution">Минский государственный лингвистический университет</p>
+            <p class="edu-year">2019-2024</p>
           </div>
-          <div class="edu-desc">Переводческий факультет, специальность – «Современные иностранные языки (перевод)», диплом бакалавра (дневное отделение)</div>
+          <p class="edu-desc">Переводческий факультет, «Современные иностранные языки (перевод)», бакалавр, дневное отделение.</p>
         </div>
         <div class="education-block">
           <div class="edu-header">
-            <span class="edu-institution">Тренинг по наставничеству — ЗАО «МТБанк»</span>
-            <span class="edu-year">2023</span>
+            <p class="edu-institution">Тренинг по наставничеству, ЗАО «МТБанк»</p>
+            <p class="edu-year">2023</p>
           </div>
         </div>
-      </div>
+      </section>
 
-      <div class="section">
-        <div class="section-title">Hard Skills</div>
-        <ul class="skills-list">
-          <li>Разработка индивидуальных планов обучения под разный уровень подготовки операторов</li>
-          <li>Обучение скриптам входящих продаж, банковским продуктам и стандартам качества обслуживания</li>
-          <li>Проведение ролевых игр и тренингов для отработки возражений и сложных сценариев звонков</li>
-          <li>Анализ записей звонков (калибровка) с выявлением зон роста и типовых ошибок стажёров</li>
-          <li>Ведение отчётности по прогрессу наставляемых и контроль достижения KPI</li>
-          <li>Проведение структурированной обратной связи по результатам работы стажёров</li>
-        </ul>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Soft Skills</div>
-        <ul class="skills-list">
-          <li>Активное слушание и эмпатия – снятие тревожности новичков перед первыми звонками</li>
-          <li>Помощь стажёрам в самостоятельном поиске решений</li>
-          <li>Мотивация команды через личный пример, признание успехов и поддержку</li>
-          <li>Стрессоустойчивость и терпение в высоконагруженной среде колл-центра</li>
-          <li>Гибкость мышления – умение адаптировать объяснения под стиль восприятия каждого стажёра</li>
-          <li>Ответственность и проактивность – достижение результатов наставляемых как собственных</li>
-        </ul>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Опыт работы</div>
-
-        <div class="job">
-          <div class="job-header">
-            <span><span class="job-title">Агент группы входящих продаж</span> — <span class="job-company">ЗАО «МТБанк»</span></span>
-            <span class="job-date">2022 – 2024</span>
-          </div>
-          <div class="job-details">Управление клиентского сервиса, г. Минск, ул. Старовиленская 100/2</div>
-          <ul class="duties">
-            <li>Обработка входящих звонков, онлайн-анкет и письменных обращений от клиентов</li>
-            <li>Регистрация всех обращений в SAP CRM-системе</li>
-            <li>Консультирование клиентов по условиям выпуска и обслуживания платёжных инструментов</li>
-            <li>Оформление заявок на банковские продукты: дебетовые и кредитные карты, потребительские кредиты, страховые продукты</li>
-            <li>Активное использование кросс-продаж: предложение сопутствующих банковских продуктов (дебетовые карты, страховки, мобильное приложение) в каждом входящем звонке</li>
-            <li>Разрешение спорных ситуаций, таких как некорректное информирование, недовольство обслуживанием, отказ от продукта</li>
-            <li>Оперативная коммуникация с внутренними подразделениями банка для оперативного решения вопросов клиентов и урегулирования нестандартных ситуаций</li>
-            <li>Проведение исходящих обзвонов с целью информирования клиентов о текущих акциях и кросс-продажи банковских продуктов</li>
-          </ul>
+      <section class="section">
+        <h2 class="section-title">Языки</h2>
+        <div class="chips">
+          <span class="chip">Английский, Advanced (C1)</span>
+          <span class="chip">Немецкий, A2/B1</span>
+          <span class="chip">Русский, рабочий язык</span>
         </div>
-
-        <div class="job">
-          <div class="job-header">
-            <span><span class="job-title">Специалист Управления ипотечного кредитования</span> — <span class="job-company">ЗАО «МТБанк»</span></span>
-            <span class="job-date">6.09.2024 – 29.11.2024</span>
-          </div>
-          <div class="job-details">ДО «Северный Берег», г. Минск, ул. Свердлова, 11</div>
-          <ul class="duties">
-            <li>Консультирование клиентов по условиям предоставления ипотечного кредитования: ипотечные программы, размеры процентных ставок, размер первоначального взноса, максимальный срок и сумма</li>
-            <li>Проверка и приём полного пакета документов от клиента на соответствие требованиям банка и внутренним регламентам. Первичная оценка платёжеспособности клиента на основе предоставленных справок</li>
-            <li>Оформление заявок и подписание с клиентами необходимого пакета документов</li>
-            <li>Полное документальное сопровождение сделки: составление и оформление кредитных договоров, дополнительных соглашений (изменение валюты, срока, графика), договоров залога/поручительства. Формирование и ведение кредитных досье клиентов с полным набором документов для передачи в архив и службу сопровождения</li>
-            <li>Предложение сопутствующих банковских продуктов (страховки) с целью защиты интересов клиента и выполнения плановых KPI по продажам дополнительных услуг</li>
-          </ul>
-        </div>
-
-        <div class="job">
-          <div class="job-header">
-            <span><span class="job-title">Junior Booker</span> — <span class="job-company">ООО «Нагорный модел менеджмент»</span></span>
-            <span class="job-date">2024 – 2025</span>
-          </div>
-          <div class="job-details">г. Минск, ул. Интернациональная, 25а-24, каб. 309</div>
-          <ul class="duties">
-            <li>Ведение и актуализация базы данных потенциальных и действующих моделей (портфолио, параметры, занятость, локация, статус). Поддержание регулярной коммуникации с моделью и её родителями с целью согласования рабочих графиков, контроля участия в проектах, а также выстраивания долгосрочных доверительных отношений</li>
-            <li>Деловая переписка с белорусскими, российскими и зарубежными агентствами и брендами (одежда, косметика, ювелирные дома) на русском и английском языках с целью обсуждения условий сотрудничества. Выстраивание долгосрочных партнёрских отношений с заказчиками</li>
-            <li>Организация и согласование съёмок. Подбор моделей под конкретные требования проекта (типаж, рост, опыт, образ)</li>
-            <li>Оперативное ведение переписки в директ-чатах официального аккаунта агентства в Instagram на русском и английском языках: ответы на запросы брендов и моделей, отбор заявок, обработка входящих предложений</li>
-            <li>Работа в платформе Mediaslide: загрузка фотографий, ведение профилей моделей, создание подборок для отправки клиентам</li>
-          </ul>
-        </div>
-
-        <div class="job">
-          <div class="job-header">
-            <span><span class="job-title">Специалист технической поддержки</span> — <span class="job-company">ООО «Саппорт Деск Технолоджис»</span></span>
-            <span class="job-date">2025 – 2026</span>
-          </div>
-          <div class="job-details">г. Минск, пр-т Независимости, д. 58А, пом. 34-30</div>
-          <ul class="duties">
-            <li>Обработка входящих обращений пользователей в чатах и звонках на английском, русском и других языках: проверка аккаунтов пользователей, предоставление чётких инструкций для устранения проблемы в соответствии с внутренними регламентами, проверка результата после выполнения рекомендаций</li>
-            <li>Консультирование по платежам и транзакциям, бонусным программам, аккаунту и прохождению KYC-верификации, игровому процессу, техническим сбоям и другим общим вопросам</li>
-            <li>Урегулирование конфликтных ситуаций: отказ в выводе средств, списание выигрыша, недовольство обслуживанием. Применение техник активного слушания, эмпатии и аргументации для снижения негатива игрока. Поиск компромиссных решений в рамках регламентов компании. Оформление компенсаций (фриспины, бонусы) при подтверждении технической ошибки на стороне системы</li>
-            <li>Эскалация нестандартных или требующих участия профильных специалистов запросов в финансовый отдел, технический департамент, отдел комплаенс. Контроль сроков решения и предоставление обратной связи игроку после закрытия запроса</li>
-            <li>Соблюдение стандартов качества обслуживания. Мой результат – ежемесячное достижение высокого показателя оценки качества консультаций (от 96 из 100)</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Профессиональные навыки</div>
-        <ul class="skills-list">
-          <li>Управление продажами: владение техниками продаж и ведение клиента от первого контакта до закрытия сделки</li>
-          <li>Клиентоориентированность: развитая эмпатия, навыки активного слушания и индивидуального подхода для выявления и закрытия ключевых потребностей клиентов</li>
-          <li>Multitasking & Research: способность эффективно переключаться между задачами без потери качества, сильные навыки быстрого поиска и работы с данными</li>
-          <li>Развитие команды: сертифицированный наставник (курс «Наставничество»), успешный опыт онбординга и поддержки новых коллег на этапе адаптации</li>
-          <li>Бизнес-коммуникации: безупречное владение стандартами деловой переписки и этикета при взаимодействии с ключевыми партнёрами и клиентами</li>
-          <li>Документооборот: ведение и контроль корректности сопроводительной документации</li>
-          <li>Техническая грамотность: уверенное владение пакетом MS Office (Word, PowerPoint) и практический опыт администрирования в CRM-системах</li>
-          <li>Языковая подготовка: <span class="lang-badge">Английский – Advanced (C1)</span> <span class="lang-badge">Немецкий – Elementary (A2/B1)</span></li>
-          <li>Лингвистическое сопровождение: навыки качественного двустороннего (устного и письменного) перевода в паре русский-английский с соблюдением терминологических стандартов</li>
-        </ul>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Личные качества и soft skills</div>
-        <ul class="skills-list">
-          <li>Командная работа и коммуникация: умение находить компромиссы, конструктивно принимать обратную связь, нацеленность на постоянное обучение</li>
-          <li>Ответственность: добросовестное выполнение задач строго в установленные сроки (дедлайны)</li>
-          <li>Языковая мотивация: свободное владение английским языком, стремление использовать его в ежедневной работе</li>
-        </ul>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Опыт работы и навыки</div>
-
-        <div class="extra-job">
-          <div class="extra-job-title">SMM-специалист (подработка / фриланс)</div>
-          <div class="extra-job-desc">Разработка SMM-стратегий, создание визуального контента (съёмка, обработка фото, монтаж видео), ведение аккаунтов.</div>
-        </div>
-
-        <div class="extra-job">
-          <div class="extra-job-title">Ассистент | Модельное агентство «Mazer»</div>
-          <div class="extra-job-desc">Ведение англоязычной деловой переписки с зарубежными партнёрами; визовая поддержка (запись, заполнение документов), администрирование сайта, организация съёмок.</div>
-        </div>
-      </div>
-
-      <div class="section">
-        <div class="section-title">Хобби</div>
-        <p style="font-size:.9rem;color:var(--text-muted);">Мобильная съёмка и видеомонтаж, регулярные занятия спортом (фитнес, плавание). Без вредных привычек.</p>
-      </div>
-
-    </div>
+      </section>
+    </main>
   </div>
 </body>
 </html>
